@@ -26,3 +26,7 @@ A Choice of University: https://www.brainzilla.com/logic/logic-grid/a-choice-of-
 Blood Donation: https://www.brainzilla.com/logic/zebra/blood-donation/
 
 Chess Tournament: https://www.brainzilla.com/logic/logic-grid/chess-tournament/
+
+Knights and Dragons: https://www.brainzilla.com/logic/logic-grid/knights-and-dragons/
+
+Five Cousins: https://www.braingle.com/brainteasers/44985/five-cousins.html
