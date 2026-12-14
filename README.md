@@ -19,6 +19,8 @@ Above the Summits: https://www.brainzilla.com/logic/logic-grid/above-the-summits
 
 Black Friday: https://www.brainzilla.com/logic/zebra/black-friday/
 
+Zebra Puzzle: https://en.wikipedia.org/wiki/Zebra_Puzzle
+
 Very Hard:
 
 A Choice of University: https://www.brainzilla.com/logic/logic-grid/a-choice-of-university/
